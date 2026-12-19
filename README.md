@@ -74,17 +74,8 @@ This experiment uses the **inset microstrip line feed** (or coaxial probe feed, 
 
 ## Design Specifications
 
-| Parameter | Value |
-|---|---|
-| Resonant frequency, f_r | ______ GHz |
-| Dielectric constant, ε_r | ______ (e.g., 4.4 for FR-4, 2.2 for RT/Duroid) |
-| Substrate height, h | ______ mm |
-| Patch width, W | ______ mm |
-| Patch length, L | ______ mm |
-| Ground plane dimensions, L_g × W_g | ______ mm |
-| Feed type | Microstrip inset feed / Coaxial probe feed |
-| Feed line width (50 Ω) | ______ mm |
-| Feed point / inset depth | ______ mm |
+<img width="1280" height="1234" alt="WhatsApp Image 2026-12-19 at 9 49 47 AM (16)" src="https://github.com/user-attachments/assets/19c69640-703e-444a-ab47-bb4df471c628" />
+
 
 ---
 
@@ -159,13 +150,10 @@ This experiment uses the **inset microstrip line feed** (or coaxial probe feed, 
 
 ## Result
 
-Resonant Frequency = 2.4GHz  
 
-Return loss = -25dB
 
-VSWR = 1.12
+<img width="1280" height="631" alt="WhatsApp Image 2026-12-19 at 9 49 47 AM (17)" src="https://github.com/user-attachments/assets/7ba18a30-6965-426d-80c0-b242707022b4" />
 
-Gain = 6.5DBI
 
 
 ## Conclusion
